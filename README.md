@@ -19,6 +19,7 @@
 
 ## 📂 프로젝트 구조
 ---
+```
 mediapiple/
 ├── dance_clip.webm # 샘플 댄스 영상
 ├── kpop_dance.png # 댄스 캐릭터 이미지
@@ -27,6 +28,7 @@ mediapiple/
 ├── side_by_side_live_v2.ipynb # 실시간 비교 Notebook
 ├── test_cam_pose.ipynb # 카메라 포즈 추출 Notebook
 └── .venv311/ # Python 가상환경
+```
 ---
 📊 주요 기능
 
